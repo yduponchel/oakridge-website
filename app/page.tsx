@@ -1,18 +1,18 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Building2, TrendingUp, Users, Zap, Globe, Smartphone, Shield } from "lucide-react"
+import { TrendingUp, Users, Zap, Globe, Smartphone, Shield } from "lucide-react"
 import Link from "next/link"
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-gray-100">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-emerald-50">
       {/* Header */}
       <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <nav className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <Building2 className="h-8 w-8 text-emerald-600" />
+            <div className="flex items-center space-x-3">
+              <img src="/logo.svg" alt="Oakridge & Co" className="h-10 w-auto" />
               <span className="text-2xl font-bold text-gray-900">Oakridge & Co</span>
             </div>
             <div className="hidden md:flex items-center space-x-8">
@@ -106,7 +106,7 @@ export default function HomePage() {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-20 bg-gray-50">
+      <section id="services" className="py-20 bg-emerald-50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Investment & Consulting Services</h2>
@@ -303,7 +303,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex items-center space-x-2 mb-4 md:mb-0">
-              <Building2 className="h-6 w-6 text-emerald-600" />
+              <img src="/logo.svg" alt="Oakridge & Co" className="h-6 w-auto" />
               <span className="text-lg font-semibold text-white">Oakridge & Co</span>
             </div>
             <div className="text-sm">© 2024 Oakridge & Co. All rights reserved.</div>
